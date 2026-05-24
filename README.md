@@ -1,18 +1,37 @@
-# React + Vite
+# Fokusko - Trening Pažnje i Koncentracije
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Fokusko** je interaktivna web aplikacija razvijena u Reactu, posebno dizajnirana kao terapeutski i edukacijski alat za djecu. Kroz tri strukturirane razine (mini-igre), aplikacija pomaže djeci u razvoju stabilne pažnje, koncentracije, slušnog pamćenja i kontrole impulsa (kočenja reakcije).
 
-Currently, two official plugins are available:
+Aplikacija je optimizirana za jednostavno izvođenje i **ne zahtijeva pristup internetu** nakon preuzimanja službenog paketa.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+##  Kako preuzeti i pokrenuti igru ?
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+Pokretanje igre je maksimalno pojednostavljeno i prilagođeno korisnicima bez tehničkog predznanja. Nije potrebno instalirati nikakve razvojne alate.
 
-Note: This will impact Vite dev & build performances.
+### Korak 1: Preuzimanje gotovog paketa
+1. Na desnoj strani ovog GitHub repozitorija pronađite sekciju **Releases** (Izdanja).
+2. Kliknite na najnoviju verziju.
+3. Unutar sekcije *Assets* kliknite na datoteku **`Fokusko-Igra.zip`** kako biste je preuzeli na svoje računalo.
 
-## Expanding the ESLint configuration
+### Korak 2: Raspakiravanje datoteke
+1. Otvorite mapu na računalu gdje vam se preuzimaju datoteke (najčešće *Preuzimanja* ili *Downloads*).
+2. Desnom tipkom miša kliknite na datoteku `Fokusko-Igra.zip` i odaberite **"Izdvoji sve..."** (ili *Extract all...*).
+3. Potvrdite klikom na gumb **"Izdvoji"** (*Extract*). Pojavit će se nova, obična mapa istog naziva.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Korak 3: Pokretanje jednim klikom
+1. Otvorite novu raspakiranu mapu.
+2. Pronađite datoteku pod nazivom **`Pokreni-Fokusko`** (prepoznat ćete je po ikoni s dva mala zupčanika; ekstenzija je `.bat`).
+3. Kliknite **dvaput brzo** na nju.
+4. Na ekranu će se nakratko otvoriti crni prozorčić, a igra će se **automatski sama pokrenuti** u vašem zadanom internetskom pregledniku.
+
+> **Važna napomena:** Nemojte gasiti crni prozorčić dok dijete igra igru jer on služi kao mini-poslužitelj. Kada završite s igranjem, jednostavno zatvorite prozor preglednika i taj crni prozorčić.
+
+## 🎮 Vodič kroz igru, pravila i tehnička podrška
+
+Detaljan vodič kroz sve tri razine igre, savjeti za terapeute/roditelje, kao i priručnik za brzo rješavanje problema nalaze se u zasebnoj datoteci **`UPUTE_ZA_IGRANJE.md`** (ili `UPUTE_ZA_IGRANJE.txt`) koja je priložena izravno unutar gotovog preuzetog paketa (`.zip`).
+
+Preuzmite paket kroz **Releases** sekciju, raspakirajte ga i tamo ćete pronaći sve potrebne slikovne i tekstualne upute za krajnje korisnike.
+
+---
