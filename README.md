@@ -9,6 +9,8 @@ Aplikacija je optimizirana za jednostavno izvođenje i **ne zahtijeva pristup in
 ##  Kako preuzeti i pokrenuti igru ?
 
 Pokretanje igre je maksimalno pojednostavljeno i prilagođeno korisnicima bez tehničkog predznanja. Nije potrebno instalirati nikakve razvojne alate.
+> **Važna napomena:**Potreban je instaliran node.js za pokretanje igre
+
 
 ### Korak 1: Preuzimanje gotovog paketa
 1. Na desnoj strani ovog GitHub repozitorija pronađite sekciju **Releases** (Izdanja).
