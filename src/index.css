@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pastel-blue: #e0f2fe;
+  --color-fokusko-yellow: #fbbf24;
+  --letter-spacing-dyslexia: 0.15em;
+}
+
+body {
+  background-color: var(--color-pastel-blue);
+  color: #111827; /* text-gray-900 */
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  user-select: none; /* select-none */
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+}
